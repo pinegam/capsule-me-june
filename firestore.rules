@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /capsules/{capsuleId} {
+      // 홈 피드: 누구나 목록 확인 가능 (편지는 UI에서만 열람일 이후 노출)
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.auth.uid == request.resource.data.uid;
+      allow update: if request.auth != null
+        && request.auth.uid == resource.data.uid;
+      allow delete: if false;
+    }
+  }
+}

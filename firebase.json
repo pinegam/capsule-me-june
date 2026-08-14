@@ -1,0 +1,18 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "auth": {
+    "providers": {
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "캡슐 미",
+        "supportEmail": "2022112485@dgu.ac.kr",
+        "authorizedRedirectUris": [
+          "http://localhost:3000",
+          "https://capsule-me.firebaseapp.com",
+          "https://capsule-me.web.app"
+        ]
+      }
+    }
+  }
+}

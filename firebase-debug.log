@@ -1,0 +1,61 @@
+[debug] [2026-08-14T07:11:16.745Z] ----------------------------------------------------------------------
+[debug] [2026-08-14T07:11:16.746Z] Command:       /usr/local/bin/node /var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/.bin/firebase deploy --only firestore:rules --project capsule-me
+[debug] [2026-08-14T07:11:16.746Z] CLI Version:   15.27.0
+[debug] [2026-08-14T07:11:16.746Z] Platform:      darwin
+[debug] [2026-08-14T07:11:16.746Z] Node Version:  v24.18.1
+[debug] [2026-08-14T07:11:16.746Z] Detected Agent: cursor
+[debug] [2026-08-14T07:11:16.747Z] Time:          Fri Aug 14 2026 16:11:16 GMT+0900 (Korean Standard Time)
+[debug] [2026-08-14T07:11:16.747Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-08-14T07:11:16.753Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-08-14T07:11:17.774Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-08-14T07:11:17.774Z] > authorizing via signed-in user (2022112485@dgu.ac.kr)
+[debug] [2026-08-14T07:11:17.774Z] [iam] checking project capsule-me for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]
+[debug] [2026-08-14T07:11:17.774Z] Checked if tokens are valid: true, expires at: 1786694940891
+[debug] [2026-08-14T07:11:17.774Z] Checked if tokens are valid: true, expires at: 1786694940891
+[debug] [2026-08-14T07:11:17.774Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/capsule-me:testIamPermissions [none]
+[debug] [2026-08-14T07:11:17.774Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/capsule-me:testIamPermissions  x-goog-user-project=capsule-me
+[debug] [2026-08-14T07:11:17.774Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/capsule-me:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[debug] [2026-08-14T07:11:17.844Z] *** [apiv2] error from fetch(https://firebase-public.firebaseio.com/cli.json, {"headers":{},"method":"GET","dispatcher":{"_events":{},"_eventsCount":0}}): Error: Request was cancelled.
+[warn] ⚠  Unable to fetch the CLI MOTD and remote config. This is not a fatal error, but may indicate an issue with your network connection. 
+[debug] [2026-08-14T07:11:17.844Z] Failed to fetch MOTD FirebaseError: Failed to make request to https://firebase-public.firebaseio.com/cli.json
+[debug] [2026-08-14T07:11:18.042Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/capsule-me:testIamPermissions 200
+[debug] [2026-08-14T07:11:18.042Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/capsule-me:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[info] 
+[info] === Deploying to 'capsule-me'...
+[info] 
+[info] i  deploying firestore 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-08-14T07:11:18.044Z] Checked if tokens are valid: true, expires at: 1786694940891
+[debug] [2026-08-14T07:11:18.044Z] Checked if tokens are valid: true, expires at: 1786694940891
+[debug] [2026-08-14T07:11:18.044Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/capsule-me/services/firestore.googleapis.com [none]
+[debug] [2026-08-14T07:11:18.044Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/capsule-me/services/firestore.googleapis.com  x-goog-user-project=capsule-me
+[debug] [2026-08-14T07:11:19.260Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/capsule-me/services/firestore.googleapis.com 200
+[debug] [2026-08-14T07:11:19.260Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/capsule-me/services/firestore.googleapis.com [omitted]
+[info] ✔  firestore: required API firestore.googleapis.com is enabled 
+[debug] [2026-08-14T07:11:19.263Z] Error: EPERM: operation not permitted, open '/Users/parkjunhyeok/.config/configstore/firebase-tools.json.2277667590'
+    at Object.openSync (node:fs:561:18)
+    at writeFile.writeFileSync [as sync] (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/write-file-atomic/index.js:205:13)
+    at set all (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/configstore/index.js:61:20)
+    at Configstore.set (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/configstore/index.js:91:12)
+    at cacheEnabledAPI (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/ensureApiEnabled.js:142:31)
+    at check (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/ensureApiEnabled.js:39:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async ensure (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/ensureApiEnabled.js:111:23)
+    at async default_1 (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/deploy/firestore/prepare.js:93:5)
+    at async chain (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/deploy/index.js:114:9)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-08-14T07:11:19.526Z] Error: EPERM: operation not permitted, open '/Users/parkjunhyeok/.config/configstore/firebase-tools.json.1038612561'
+    at Object.openSync (node:fs:561:18)
+    at writeFile.writeFileSync [as sync] (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/write-file-atomic/index.js:205:13)
+    at set all (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/configstore/index.js:61:20)
+    at Configstore.delete (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/configstore/index.js:101:12)
+    at process.<anonymous> (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/bin/cli.js:95:45)
+    at process.emit (node:events:521:24)
+    at process.exit (node:internal/process/per_thread:236:15)
+    at Timeout._onTimeout (/private/var/folders/qc/9q1js78x63b5s1_j8k_69x800000gn/T/cursor-sandbox-cache/1c2ba814ea3148eb5718bf22e5034a5c/npm/_npx/ba4f1959e38407b5/node_modules/firebase-tools/lib/errorOut.js:20:17)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+[error] 
+[error] Error: An unexpected error has occurred.
